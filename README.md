@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/banner.png" alt="Online Retail Sales Analytics" width="100%">
+  <img src="banner.png" alt="Online Retail Sales Analytics" width="100%">
 </p>
 
 <p align="center">
@@ -10,7 +10,7 @@
 
 ## Dashboard Preview
 
-![Overview page](images/overview.png)
+![Overview page](overview.png)
 
 *Page 1 of 3: Overview. The Product and Country pages are in the Dashboard section below.*
 
@@ -122,10 +122,10 @@ All three pages share the same header, page navigator and synced filters (Date, 
 Shown at the top of this README.
 
 ### Page 2: Product Performance
-![Product page](images/product.png)
+![Product page](product.png)
 
 ### Page 3: Country Analysis
-![Country page](images/country.png)
+![Country page](country.png)
 
 ## Key Insights
 
@@ -158,4 +158,4 @@ Shown at the top of this README.
 
 ## Author
 
-**Naren** | [LinkedIn](https://www.linkedin.com/) | [GitHub](https://github.com/)
+**Naren** | [LinkedIn](https://www.linkedin.com/) | [GitHub](https://github.com/Narend-04)
