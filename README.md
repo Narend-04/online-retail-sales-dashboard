@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.png" alt="Online Retail Sales Analytics" width="100%">
+  <img src="banner.png" alt="Online Retail Sales  Analytics" width="100%">
 </p>
 
 <p align="center">
